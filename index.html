@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Política de privacidad de Numdroid, app Android para crear y presentar material matemático." />
-  <title>Política de privacidad — Numdroid</title>
+  <title>Política de privacidad - Numdroid</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -59,21 +59,27 @@
   <main>
     <article class="card">
       <h1>Política de privacidad — Numdroid</h1>
-      <p class="meta">Última actualización: 29 de septiembre de 2026</p>
+      <p class="meta">Última actualización: 5 de diciembre de 2026</p>
       <p class="meta">Desarrollador: Miguel Chiri</p>
 
       <h2>1. Resumen</h2>
       <p>
         Numdroid es una aplicación Android para crear y presentar material matemático
         (texto, ecuaciones LaTeX, gráficas, formas, imágenes y dibujo a mano) de forma
-        local en el dispositivo. Tus proyectos se guardan en tu teléfono y
-        <strong>no se envían a servidores del desarrollador</strong>.
+        local en el dispositivo. Tus proyectos se guardan en el almacenamiento
+        privado de la app, en tu teléfono.
       </p>
       <p>
         Si tú lo activas, Numdroid puede guardar una copia de tus proyectos en
         <strong>tu propia cuenta de Google Drive</strong>. Esa copia va directamente de tu
         teléfono a tu Drive; el desarrollador no tiene acceso a ella. Esta política
         describe qué datos intervienen al usar la app.
+      </p>
+      <p>
+        Si conviertes escritura manuscrita en <strong>texto</strong> o en
+        <strong>ecuación</strong>, el reconocimiento se hace en tu dispositivo.
+        La primera vez, la app puede pedir permiso para descargar el modelo
+        correspondiente. Los trazos y el resultado reconocido se quedan en el teléfono.
       </p>
 
       <h2>2. Datos que la app guarda en tu dispositivo</h2>
@@ -85,7 +91,8 @@
         <li>Los proyectos que creas: páginas, textos, ecuaciones, gráficas, formas, trazos y miniaturas.</li>
         <li>Las imágenes que insertas en tus proyectos (se guarda una copia dentro de la app).</li>
         <li>Las carpetas en las que organizas tus proyectos y la papelera (los proyectos eliminados se conservan 30 días).</li>
-        <li>Preferencias de la app: tema, colores personalizados, opciones de rejilla y el último proyecto abierto.</li>
+        <li>Preferencias de la app: tema, colores personalizados, opciones de rejilla, modo del editor de ecuaciones, tamaño inicial del texto y de la ecuación reconocidos, y el último proyecto abierto.</li>
+        <li>Los modelos de reconocimiento de escritura que descargas: el de texto y el de ecuaciones. Se guardan en el dispositivo para poder reconocer sin conexión.</li>
         <li>
           Si conectas Google Drive: la dirección de correo de la cuenta conectada, las
           opciones de la copia (copia automática, solo con Wi-Fi) y un registro técnico
@@ -94,8 +101,9 @@
         <li>Archivos temporales de exportación (PNG, PDF, ZIP) cuando exportas o compartes.</li>
       </ul>
       <p>
-        Numdroid no requiere crear una cuenta ni conexión a Internet para crear o
-        editar proyectos.
+        Crear y editar proyectos no requiere crear una cuenta ni tener conexión a
+        Internet. La conexión se usa para las compras, la copia en Drive si la
+        activas y la primera descarga de un modelo de reconocimiento.
       </p>
 
       <h2>3. Imágenes y archivos que eliges</h2>
@@ -230,18 +238,73 @@
         suscripciones → Suscripciones.
       </p>
 
-      <h2>6. Datos que no recopilamos</h2>
+      <h2>6. Reconocimiento de escritura</h2>
+      <p>
+        En el lápiz <strong>Asistido</strong> (y también al seleccionar un trazo ya
+        dibujado) puedes convertir la tinta en <strong>Texto</strong> o en
+        <strong>Ecuación</strong>. El reconocimiento se ejecuta
+        <strong>en tu dispositivo</strong>. Los trazos, el texto y la ecuación
+        reconocidos se quedan en el teléfono y forman parte de tu proyecto.
+        El desarrollador no los recibe.
+      </p>
+
+      <h3>Texto (ML Kit)</h3>
+      <p>
+        La opción <strong>Texto</strong> usa
+        <strong>Google ML Kit Digital Ink Recognition</strong> para convertir trazos
+        manuscritos en texto editable. El reconocimiento se ejecuta en el dispositivo.
+      </p>
+      <p>
+        La primera vez que usas esta función (o un idioma nuevo) la app puede
+        <strong>descargar un modelo de reconocimiento</strong> (por ejemplo español,
+        unos 20&nbsp;MB) desde los servidores de Google. Después puedes reconocer
+        texto <strong>sin conexión</strong>. ML Kit puede contactar ocasionalmente
+        con Google para actualizaciones del modelo y enviar
+        <strong>métricas de rendimiento y uso del API</strong>. Esas métricas
+        describen el funcionamiento de la biblioteca; el contenido de tus trazos
+        se queda en el dispositivo. El tratamiento de esas métricas se rige por la
+        <a href="https://developers.google.com/ml-kit/terms" rel="noopener noreferrer" target="_blank">política de ML Kit</a>
+        y la
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">política de privacidad de Google</a>.
+        Esas métricas no se usan para publicidad.
+      </p>
+
+      <h3>Ecuación</h3>
+      <p>
+        La opción <strong>Ecuación</strong> convierte la escritura manuscrita en una
+        ecuación editable. El reconocimiento usa un modelo local
+        (<strong>TexTeller</strong>) que se ejecuta en el dispositivo con
+        ONNX Runtime. Los trazos y la fórmula reconocida se quedan en el teléfono.
+      </p>
+      <p>
+        El modelo ocupa unos <strong>300&nbsp;MB</strong> y se descarga solo si tú
+        autorizas la descarga al usar Ecuación por primera vez. En la versión
+        publicada en Google Play, el paquete lo entrega
+        <strong>Google Play</strong> (descarga bajo demanda). Si usas datos
+        móviles, Google Play puede pedirte confirmación o esperar a una red
+        Wi-Fi. Después de la descarga, el reconocimiento funciona
+        <strong>sin conexión</strong>.
+      </p>
+      <p>
+        La entrega del paquete por Google Play se rige por la
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">política de privacidad de Google</a>.
+        El modelo y su código se distribuyen con licencia Apache-2.0; los avisos
+        están en <strong>Acerca de → Licencias</strong> dentro de la app.
+      </p>
+
+      <h2>7. Datos que permanecen en tu dispositivo</h2>
       <p>
         El desarrollador de Numdroid no recibe en servidores propios:
       </p>
       <ul>
         <li>Tu nombre, correo ni perfil de usuario (la app no tiene cuentas propias; el correo de Google Drive solo se usa en tu dispositivo).</li>
         <li>El contenido de tus proyectos ni las imágenes que insertas (si activas la copia, van solo a tu propio Google Drive).</li>
+        <li>Los trazos manuscritos ni el texto o la ecuación que se reconocen a partir de ellos.</li>
         <li>Ubicación, contactos, fotos de tu galería, audio ni datos de la cámara.</li>
         <li>Analíticas propias, publicidad ni rastreo entre apps.</li>
       </ul>
 
-      <h2>7. Permisos</h2>
+      <h2>8. Permisos</h2>
       <ul>
         <li>
           <strong>Facturación de Google Play</strong>: para la suscripción Premium. La
@@ -250,8 +313,9 @@
         </li>
         <li>
           <strong>Acceso a Internet y estado de la red</strong>: para comunicarse con
-          Google Play y, si conectas tu cuenta, con Google Drive. El estado de la red se
-          usa para saber si hay Wi-Fi antes de hacer una copia.
+          Google Play, descargar el modelo de texto de ML Kit o el modelo de
+          ecuaciones cuando hace falta y, si conectas tu cuenta, con Google Drive.
+          El estado de la red se usa para saber si hay Wi-Fi antes de hacer una copia.
         </li>
         <li>
           <strong>Tareas en segundo plano</strong> (iniciar al encender el teléfono y
@@ -265,7 +329,7 @@
         ubicación, los contactos ni a tu galería de fotos.
       </p>
 
-      <h2>8. Informes de fallos</h2>
+      <h2>9. Informes de fallos</h2>
       <p>
         Si lo has autorizado en la configuración de tu dispositivo, Google Play puede
         proporcionar al desarrollador informes de fallos y estadísticas anónimas y
@@ -274,7 +338,7 @@
         contenido de tus proyectos y se usan solo para corregir errores.
       </p>
 
-      <h2>9. Copias de seguridad del sistema</h2>
+      <h2>10. Copias de seguridad del sistema</h2>
       <p>
         Además de la copia opcional en Google Drive descrita en el apartado 4, Android
         puede incluir datos de la app (proyectos, imágenes y preferencias) en las copias
@@ -284,16 +348,16 @@
         Android.
       </p>
 
-      <h2>10. Seguridad</h2>
+      <h2>11. Seguridad</h2>
       <p>
         Tus datos se guardan en el almacenamiento privado de la app, protegido por
         Android frente al acceso de otras aplicaciones. Las comunicaciones con Google
-        Drive y Google Play están cifradas (HTTPS). Los archivos que exportas son
-        copias; una vez compartidos, quedan bajo el control de la app o el destino que
-        elijas.
+        Drive y Google Play (compras y descarga del modelo de ecuaciones) están
+        cifradas (HTTPS). Los archivos que exportas son copias; una vez compartidos,
+        quedan bajo el control de la app o el destino que elijas.
       </p>
 
-      <h2 id="eliminar-datos">11. Cómo borrar tus datos y cuánto se conservan</h2>
+      <h2 id="eliminar-datos">12. Cómo borrar tus datos y cuánto se conservan</h2>
       <p>
         Numdroid no guarda tus datos en servidores del desarrollador, así que puedes
         borrarlos tú mismo en cualquier momento:
@@ -307,8 +371,9 @@
         </li>
         <li>
           <strong>Todos los datos del teléfono</strong> (proyectos, imágenes, carpetas,
-          preferencias y registro de la copia en Drive): Ajustes de Android → Apps →
-          Numdroid → Almacenamiento → <em>Borrar datos</em>, o desinstala la app.
+          preferencias, registro de la copia en Drive y modelos de reconocimiento
+          guardados por la app): Ajustes de Android → Apps → Numdroid →
+          Almacenamiento → <em>Borrar datos</em>, o desinstala la app.
         </li>
         <li>
           <strong>La copia en Google Drive:</strong> en la app, icono de nube →
@@ -336,7 +401,7 @@
         con el asunto «Borrar mis datos — Numdroid».
       </p>
 
-      <h2>12. Menores de edad</h2>
+      <h2>13. Menores de edad</h2>
       <p>
         Numdroid está dirigida a personas mayores de 18 años y no está diseñada para
         niños. La app no recopila a sabiendas datos personales de ningún menor de
@@ -344,23 +409,24 @@
         parentales para autorizarlas.
       </p>
 
-      <h2>13. Tus derechos</h2>
+      <h2>14. Tus derechos</h2>
       <p>
-        Como Numdroid no guarda datos personales en servidores propios, el desarrollador
-        no dispone de datos tuyos que consultar, corregir o eliminar. Tus proyectos están
-        en tu dispositivo y, si activas la copia, en tu propio Google Drive: los controlas
-        tú y puedes borrarlos cuando quieras. Para los datos relacionados con tu cuenta de
-        Google, Google Drive o las compras, puedes ejercer tus derechos ante Google.
+        Numdroid guarda tus proyectos, preferencias y modelos de reconocimiento en tu
+        dispositivo. El desarrollador no tiene en servidores propios datos tuyos que
+        consultar, corregir o eliminar. Puedes borrar lo que está en el teléfono y, si
+        activas la copia, lo que está en tu Google Drive. Para los datos relacionados
+        con tu cuenta de Google, Google Drive, Google Play o las métricas de ML Kit,
+        puedes ejercer tus derechos ante Google.
       </p>
 
-      <h2>14. Cambios</h2>
+      <h2>15. Cambios</h2>
       <p>
         Podemos actualizar esta política. La fecha de «Última actualización» indica la
         versión vigente. Si un cambio afecta de forma importante a cómo se tratan tus
         datos, te avisaremos dentro de la app antes de que entre en vigor.
       </p>
 
-      <h2>15. Contacto</h2>
+      <h2>16. Contacto</h2>
       <p>
         Si tienes preguntas sobre privacidad en Numdroid, escribe a:
         <a href="mailto:appsangel.soporte@gmail.com">appsangel.soporte@gmail.com</a>.
