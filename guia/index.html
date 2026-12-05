@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Guía de uso de Numdroid: crea y presenta material matemático con texto, ecuaciones, gráficas, formas, circuitos, imágenes y dibujo a mano." />
-  <title>Guía de uso — Numdroid</title>
+  <title>Guía de uso - Numdroid</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -106,7 +106,7 @@
 
     <article class="card">
       <h1>Guía de uso — Numdroid</h1>
-      <p class="meta">Versión de la app: 2.38 · Última actualización: 7 de octubre de 2026</p>
+      <p class="meta">Versión de la app: 2.51 · Última actualización: 5 de diciembre de 2026</p>
       <p>
         Numdroid es una app para crear y presentar material matemático en hojas: texto,
         ecuaciones, gráficas, formas geométricas, circuitos, diagramas de flujo, imágenes
@@ -114,9 +114,11 @@
         paso a paso, revelando cada elemento cuando quieras.
       </p>
       <p>
-        Todo funciona <strong>sin conexión a Internet</strong> y tus documentos se guardan
-        en tu teléfono. Si quieres, puedes guardar una copia en tu
-        <a href="#nube">Google Drive</a>.
+        Puedes crear, editar, presentar y exportar <strong>sin conexión a Internet</strong>.
+        Tus documentos se guardan en tu teléfono. Si quieres, puedes guardar una copia en tu
+        <a href="#nube">Google Drive</a>. La primera vez que conviertes escritura manuscrita
+        en texto o en ecuación, la app puede pedir permiso para descargar un modelo; después
+        el reconocimiento funciona en el dispositivo.
       </p>
 
       <nav id="indice" aria-label="Índice">
@@ -136,7 +138,7 @@
           <li><a href="#graficas">Gráficas</a></li>
           <li><a href="#formas">Formas, circuitos y flujogramas</a></li>
           <li><a href="#imagenes">Imágenes</a></li>
-          <li><a href="#dibujo">Lápiz, resaltador y láser</a></li>
+          <li><a href="#dibujo">Lápiz, resaltador, colorear y láser</a></li>
           <li><a href="#deshacer">Deshacer y rehacer</a></li>
           <li><a href="#presentacion">Presentación</a></li>
           <li><a href="#exportar">Exportar y compartir</a></li>
@@ -172,7 +174,7 @@
       <ul>
         <li><strong>Flecha atrás</strong> (arriba a la izquierda): vuelve a la galería.</li>
         <li><strong>Barra superior</strong>: el contador de páginas (por ejemplo <code>1/3</code>), el botón <strong>Ajuste</strong> (icono de cuadrícula), deshacer, rehacer, <strong>Presentación</strong> (icono de diapositiva) y <strong>Archivo</strong> (icono de carpeta).</li>
-        <li><strong>Barra inferior</strong>: botones para insertar (texto, ecuación, gráfica, formas e imagen) y las herramientas (selección, láser, lápiz, resaltador y borrador).</li>
+        <li><strong>Barra inferior</strong>: botones para insertar (texto, ecuación, gráfica, formas e imagen) y las herramientas (selección, láser, lápiz, resaltador, borrador y <a href="#colorear">colorear</a>).</li>
         <li><strong>Panel inferior de edición</strong>: aparece al seleccionar un elemento, con sus opciones.</li>
       </ul>
       <h3>Cómo funcionan las herramientas</h3>
@@ -210,7 +212,7 @@
         <li><strong>Importar</strong>: añade un proyecto <code>.numdroid</code>.</li>
         <li><strong>Nube</strong>: abre la <a href="#nube">copia en Google Drive</a>. Su icono indica el estado de la copia.</li>
         <li><strong>Premium</strong>: la corona abre los planes; con Premium activo verás la pastilla <strong>Premium</strong>.</li>
-        <li><strong>Menú ⋮</strong>: configuración (tema de la app y <a href="#modos-ecuacion">editor de ecuaciones</a>), <a href="#papelera">Papelera</a>, Guía de uso, Política de privacidad y Acerca de.</li>
+        <li><strong>Menú ⋮</strong>: <strong>Configuración</strong> (tema de la app, <a href="#modos-ecuacion">editor de ecuaciones</a> y tamaño inicial del texto o de la ecuación reconocida), <a href="#papelera">Papelera</a>, Guía de uso, Política de privacidad y Acerca de.</li>
       </ul>
 
       <h3>Renombrar, mover, duplicar, exportar o eliminar</h3>
@@ -493,6 +495,7 @@
       <ul>
         <li><strong>Capas</strong>: lleva un elemento al frente o atrás.</li>
         <li><strong>Mover a otra página</strong>: si el documento tiene varias páginas.</li>
+        <li><strong>Texto</strong> y <strong>Ecuación</strong>: si seleccionas un trazo del lápiz, puedes convertirlo en texto o en ecuación editable, igual que en el modo <a href="#dibujo">Asistido</a>.</li>
         <li><strong>Eliminar</strong>.</li>
       </ul>
       <p class="back"><a href="#indice">↑ Volver al índice</a></p>
@@ -670,41 +673,75 @@
         <li>Elige <strong>Plano</strong> (cartesiano) o <strong>Recta</strong> (recta numérica).</li>
         <li>Toca dos veces para editarla. Arrastra el mango de la esquina para cambiar su tamaño.</li>
       </ol>
+      <p>
+        Las funciones y los conjuntos se escriben como fórmulas, igual que en el
+        <a href="#ecuaciones">editor visual de ecuaciones</a>: tocas la fila, ves la
+        fórmula y usas un teclado propio. No hace falta saber LaTeX.
+      </p>
 
       <h3>Plano cartesiano</h3>
       <p>
-        Escribe cada función en su fila. Toca el prefijo de la fila (por ejemplo
-        <code>f: y=</code>) para cambiar el tipo de curva:
+        Cada curva va en su fila. Toca el prefijo (por ejemplo <code>f: y=</code>)
+        para cambiar el tipo:
       </p>
       <ul>
-        <li><strong>en x</strong>: <code>y = f(x)</code>, por ejemplo <code>sin(x)</code>.</li>
+        <li><strong>en x</strong>: <code>y = f(x)</code>, por ejemplo un seno o <code>x²</code>.</li>
         <li><strong>en y</strong>: <code>x = f(y)</code>.</li>
-        <li><strong>polar</strong>: <code>r = f(θ)</code>, por ejemplo <code>r=1</code> para una circunferencia.</li>
-        <li><strong>paramétrica</strong>: dos campos, <code>x(t)</code> e <code>y(t)</code>.</li>
-        <li><strong>relación</strong>: ecuaciones o desigualdades, como <code>x^2+y^2=4</code> o <code>y≥2x</code>. Las desigualdades se sombrean.</li>
-        <li><strong>tabla de valores</strong>: escribe pares x | y para dibujar puntos, que puedes unir o cerrar como figura desde el menú <strong>⋮</strong>.</li>
+        <li><strong>polar</strong>: <code>r = f(θ)</code>, por ejemplo <code>r=1</code> para una circunferencia. La tecla de la variable inserta <code>θ</code>.</li>
+        <li><strong>paramétrica</strong>: dos fórmulas, <code>x(t)</code> e <code>y(t)</code>.</li>
+        <li><strong>relación</strong>: ecuaciones o desigualdades, como <code>x²+y²=4</code> o <code>y≥2x</code>. Las desigualdades se sombrean. En este tipo el teclado añade <code>=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>≤</code> y <code>≥</code>.</li>
+        <li><strong>tabla de valores</strong>: pares x e y. Toca la fila para abrir la tabla.</li>
       </ul>
       <ul>
-        <li>Añade más curvas con <strong>+</strong> (hasta 10).</li>
+        <li>Toca la fórmula de una fila para editarla. El cursor se mueve como en una ecuación: toca cualquier parte de la fórmula o usa las flechas.</li>
+        <li>La pastilla <strong>f(x)</strong> / <strong>Plano</strong> del teclado cambia entre escribir la curva y ajustar la ventana.</li>
+        <li>En el teclado de la curva verás números, la variable libre (<code>x</code>, <code>y</code>, <code>θ</code> o <code>t</code>), operadores y categorías: <strong>Estruct.</strong> (fracciones, raíces, potencias, valor absoluto, suelo y techo), <strong>Álgebra</strong>, <strong>Trig</strong>, <strong>Hip.</strong>, <strong>Grados</strong> y <strong>Varias</strong>.</li>
+        <li>Añade más curvas con <strong>Añadir función</strong> (hasta 10).</li>
         <li>Toca el círculo de color de una fila para cambiar el color de esa curva.</li>
-        <li>El menú <strong>⋮</strong> de cada fila permite cambiar el grosor, ocultar la curva, limitar su dominio o eliminarla.</li>
-        <li>Las funciones usan radianes. Para grados, usa <code>sind</code>, <code>cosd</code>, <code>tand</code>…</li>
+        <li>El menú <strong>⋮</strong> de cada fila permite cambiar color y grosor, ocultar o mostrar la curva, limitar el dominio de muestreo o eliminarla. En las relaciones se usa el cuadro del plano.</li>
+        <li>Las funciones trigonométricas usan radianes. Para grados, usa las funciones de <strong>Grados</strong> (<code>sind</code>, <code>cosd</code>…).</li>
       </ul>
+      <div class="note">
+        <strong>Mientras escribes</strong>
+        Si la fórmula está a medias, se conserva la última curva válida. Si usas una
+        forma que la gráfica no admite (por ejemplo una integral), aparece un aviso
+        en rojo y la curva anterior se mantiene.
+      </div>
+
+      <h3>Tabla de valores</h3>
+      <ol>
+        <li>Cambia el tipo de la fila a <strong>tabla de valores</strong> y toca la fila.</li>
+        <li>Escribe cada celda como una fórmula numérica. Valen constantes como <code>sin(1)</code>, <code>√2</code> o <code>π/2</code>.</li>
+        <li>Añade filas con <strong>Fila</strong>.</li>
+        <li>Elige <strong>Puntos</strong>, <strong>Polilínea</strong> o <strong>Figura</strong>.</li>
+        <li>Toca <strong>Atrás</strong> para volver a la lista de curvas.</li>
+      </ol>
+      <p>Mientras editas la tabla, las demás curvas se ocultan para dejar sitio a las celdas. Con la tabla cerrada, la fila muestra una vista previa corta de los puntos.</p>
 
       <h3>Ajustar los ejes</h3>
       <p>
-        Toca <strong>vista</strong> en el teclado para elegir el rango de X e Y, mostrar u
-        ocultar la rejilla y los números de los ejes, y cambiar el tamaño de los ejes con
-        <strong>−</strong> y <strong>+</strong>. Toca <strong>123</strong> para volver al teclado.
+        Toca la pastilla <strong>Plano</strong> (o cualquiera de los campos de límite)
+        para ver el rango de X e Y, mostrar u ocultar la <strong>rejilla</strong> y los
+        <strong>números</strong> de los ejes, y cambiar el tamaño de los ejes con
+        <strong>−</strong> y <strong>+</strong> (de 30&nbsp;% a 300&nbsp;%; el valor inicial
+        es 80&nbsp;%). Ese porcentaje agranda números, marcas, flechas y el trazo de los
+        ejes; las curvas conservan su grosor.
+      </p>
+      <p>
+        El círculo de color de la fila de acciones cambia el color de
+        <strong>ejes, rejilla y números</strong>.
       </p>
       <div class="note">
         <strong>Consejo</strong>
-        Los campos numéricos aceptan expresiones como <code>π/2</code>, <code>1/3</code> o
-        <code>-2*e</code>.
+        Los límites del plano y el dominio de muestreo aceptan expresiones como
+        <code>π/2</code>, <code>1/3</code> o <code>−2·e</code>.
       </div>
 
       <h3>Recta numérica</h3>
-      <p>Escribe conjuntos en cada fila. Ejemplos:</p>
+      <p>
+        Cada conjunto se escribe como fórmula en su fila. Toca la fila para editarla.
+        Ejemplos:
+      </p>
       <ul>
         <li>Puntos: <code>2</code>, <code>{1,2,3}</code></li>
         <li>Intervalos: <code>[2,5)</code>, <code>(−1,4]</code>, <code>[2,+∞)</code></li>
@@ -712,9 +749,19 @@
         <li>Uniones: <code>[0,1] ∪ {2}</code></li>
       </ul>
       <p>
-        Un círculo relleno ● indica que el extremo está incluido y uno vacío ○ que está
-        excluido. Activa <strong>Apilar</strong> para dibujar cada conjunto en su propia línea.
+        El teclado de conjuntos incluye corchetes, llaves, <code>∪</code>,
+        <code>∞</code>, <code>x</code> y las desigualdades.
       </p>
+      <p>
+        Un círculo relleno ● indica que el extremo está incluido y uno vacío ○ que está
+        excluido. Los rayos hacia ±∞ llevan flecha.
+      </p>
+      <ul>
+        <li>Arriba del teclado están los límites <strong>x</strong> (mínimo y máximo). Esos campos se rellenan con el teclado numérico.</li>
+        <li>Las pastillas <strong>marcas</strong>, <strong>números</strong> y <strong>apilar</strong> muestran u ocultan las marcas y los números del eje, o dibujan cada conjunto en su propia línea.</li>
+        <li><strong>−</strong> y <strong>+</strong> cambian el tamaño del eje (30&nbsp;% a 300&nbsp;%). En tablet, ese control queda debajo de las pastillas.</li>
+        <li>Añade conjuntos con <strong>Añadir conjunto</strong> (hasta 10). El menú <strong>⋮</strong> permite cambiar el color, ocultar o eliminar el conjunto. El círculo de color de la fila de acciones cambia el color del eje.</li>
+      </ul>
       <p class="back"><a href="#indice">↑ Volver al índice</a></p>
     </section>
 
@@ -782,7 +829,7 @@
 
     <!-- ============================================================ -->
     <section id="dibujo" class="card">
-      <h2>Lápiz, resaltador y láser</h2>
+      <h2>Lápiz, resaltador, colorear y láser</h2>
 
       <h3>Lápiz</h3>
       <p>
@@ -791,8 +838,20 @@
       </p>
       <ul>
         <li><strong>Libre</strong>: el trazo queda tal cual lo dibujas.</li>
-        <li><strong>Asistido</strong>: al soltar, el trazo se convierte en la forma más parecida (línea, rectángulo, cuadrado, círculo, elipse o triángulo). Si no se parece a ninguna, queda libre.</li>
+        <li>
+          <strong>Asistido</strong>: cada trazo nuevo queda pendiente automáticamente.
+          <strong>Texto</strong> convierte la escritura manuscrita en texto editable (en el dispositivo; la primera vez puede descargar un modelo de español).
+          <strong>Ecuación</strong> convierte la escritura en una ecuación editable (en el dispositivo; la primera vez la app pide permiso para descargar el modelo de ecuaciones, unos 300&nbsp;MB desde Google Play; después funciona sin conexión).
+          <strong>Forma</strong> convierte en figura (línea, rectángulo, cuadrado, círculo, elipse o triángulo; también con varios segmentos).
+          <strong>Descartar</strong> limpia los pendientes sin borrar el dibujo. Si el reconocimiento falla, la tinta se conserva.
+          También puedes seleccionar un trazo ya dibujado y convertirlo con <strong>Texto</strong> o <strong>Ecuación</strong> en su panel.
+        </li>
       </ul>
+      <p>
+        En la galería, menú <strong>⋮</strong> → <strong>Configuración</strong>, puedes
+        elegir el <strong>tamaño inicial</strong> del texto y de la ecuación reconocidos.
+        Ese tamaño vale para las conversiones siguientes.
+      </p>
 
       <h3>Resaltador</h3>
       <p>
@@ -802,8 +861,19 @@
 
       <h3>Borrador</h3>
       <p>
-        Pasa el dedo sobre los trazos del lápiz o del resaltador para borrarlos. No borra
-        textos, ecuaciones, formas ni imágenes: esos se eliminan desde su panel.
+        Pasa el dedo sobre los trazos del lápiz o del resaltador, o sobre una forma
+        dibujada con el lápiz en modo <strong>Asistido</strong>, para borrarlos. No borra
+        textos, ecuaciones, imágenes ni formas insertadas desde el menú: esos se
+        eliminan desde su panel. Toca de nuevo el botón del borrador para elegir el
+        tamaño del radio.
+      </p>
+
+      <h3 id="colorear">Colorear</h3>
+      <p>
+        Toca <strong>Colorear</strong> y arrastra sobre el contenido de la hoja. En un
+        texto o una ecuación se colorean las letras o símbolos que tocas; en trazos,
+        formas, gráficas, circuitos y flujogramas se colorea el objeto entero. Toca de
+        nuevo el botón para elegir color y radio.
       </p>
 
       <h3>Puntero láser</h3>
@@ -1006,8 +1076,10 @@
 
       <h3>¿Necesito Internet?</h3>
       <p>
-        No. Puedes crear, editar, presentar y exportar sin conexión. Solo se usa Internet
-        para las compras en Google Play y, si la activas, para la copia en Google Drive.
+        No. Puedes crear, editar, presentar y exportar sin conexión. Internet se usa
+        para las compras en Google Play, para la copia en Google Drive si la activas,
+        y la primera vez que reconoces escritura manuscrita (el modelo de texto o el
+        modelo de ecuaciones). Después, el reconocimiento funciona en el dispositivo.
       </p>
 
       <h3>¿Dónde se guardan mis proyectos?</h3>
@@ -1052,6 +1124,14 @@
         Sí. Cambia al <a href="#modos-ecuacion">modo código</a> con la pastilla
         <strong>Visual β</strong> de la ecuación o en galería → <strong>⋮</strong> →
         <strong>Editor de ecuaciones</strong>. La app lo recordará.
+      </p>
+
+      <h3>¿Puedo dibujar una ecuación a mano y convertirla?</h3>
+      <p>
+        Sí. En el lápiz, activa <strong>Asistido</strong>, escribe la fórmula y toca
+        <strong>Ecuación</strong>. También puedes seleccionar el trazo y tocar
+        <strong>Ecuación</strong> en su panel. La primera vez hace falta descargar el
+        modelo; después el reconocimiento es local.
       </p>
 
       <h3>¿Puedo ver todas las páginas a la vez?</h3>
