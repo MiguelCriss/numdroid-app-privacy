@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
@@ -106,7 +106,7 @@
 
     <article class="card">
       <h1>Guía de uso - Numdroid</h1>
-      <p class="meta">Versión de la app: 2.52 · Última actualización: 11 de diciembre de 2026</p>
+      <p class="meta">Versión de la app: 2.53 · Última actualización: 12 de diciembre de 2026</p>
       <p>
         Numdroid es una app para crear y presentar material matemático en hojas: texto,
         ecuaciones, gráficas, formas geométricas, circuitos, diagramas de flujo, imágenes
@@ -316,7 +316,14 @@
       <p>
         Numdroid puede copiar tus proyectos y carpetas en <strong>tu Google Drive</strong>,
         dentro de una carpeta <strong>Numdroid</strong> con las mismas carpetas que en la
-        app. Cada proyecto se guarda como un archivo <code>.numdroid</code>.
+        app. Cada proyecto se guarda como un archivo <code>.numdroid</code> (incluidas las
+        imágenes del diseño del documento, como marcas de agua).
+      </p>
+      <p>
+        También se copian tus <strong>plantillas de diseño</strong> (carpeta
+        <code>Numdroid/Plantillas</code>) y un archivo <code>ajustes.json</code> con tus
+        colores personalizados y preferencias globales (tema, tamaño de texto y ecuación,
+        cuadrícula e imanes).
       </p>
       <div class="note premium">
         <strong>Premium</strong>
@@ -381,6 +388,7 @@
       </ol>
       <ul>
         <li>Los proyectos vuelven a sus carpetas; si faltan, se crean.</li>
+        <li>Al restaurar también se recuperan tus plantillas de diseño que falten y los colores y ajustes de tu copia que el teléfono aún no tenga. Nunca se pisa lo que ya tienes.</li>
         <li>Lo que ya está al día aparece en la sección plegable <strong>Ya en el teléfono</strong>, con una marca ✓.</li>
         <li>Lo que está en <code>Numdroid/Papelera</code> no se ofrece.</li>
         <li>Si tu Drive no tiene copias de Numdroid, la app te lo dice y te ofrece <strong>Desconectar</strong>.</li>
@@ -516,8 +524,9 @@
       <h3>Seleccionar un elemento</h3>
       <ul>
         <li><strong>Toca</strong> un elemento para seleccionarlo.</li>
-        <li>Tócalo otra vez, sin prisa, para quitar la selección.</li>
-        <li><strong>Toca dos veces</strong> rápido para abrir su editor.</li>
+        <li>Tócalo otra vez para quitar la selección. En imágenes, formas, gráficas y demás, se quita al instante; en <strong>textos y ecuaciones</strong> hay una espera mínima para distinguirlo del doble toque.</li>
+        <li><strong>Toca dos veces</strong> rápido un texto o una ecuación para abrir su editor.</li>
+        <li>Toca un espacio vacío de la hoja para quitar la selección.</li>
       </ul>
 
       <h3>Modos de selección</h3>
@@ -525,7 +534,14 @@
       <ul>
         <li><strong>Uno</strong>: selecciona un elemento cada vez.</li>
         <li><strong>Multitoque</strong>: cada toque añade o quita elementos de la selección.</li>
-        <li><strong>Por trazo</strong>: dibuja un trazo con el dedo y se seleccionan todos los elementos que toque. En este modo, usa dos dedos para mover la vista.</li>
+        <li><strong>Por trazo</strong>: dibuja un trazo y se seleccionan todos los elementos que toque, aunque estén superpuestos. Si tu dispositivo tiene lápiz óptico (por ejemplo S Pen), el lápiz traza y el dedo mueve la vista; si no, traza el dedo y se usan dos dedos para mover la vista.</li>
+      </ul>
+      <p>En el modo <strong>Por trazo</strong> también puedes <strong>tocar</strong>, con el dedo o con el lápiz:</p>
+      <ul>
+        <li>Tocar un elemento sin seleccionar lo <strong>selecciona</strong>.</li>
+        <li>Tocar un espacio vacío <strong>quita la selección</strong>.</li>
+        <li>Tocar el elemento seleccionado quita la selección. Si hay <strong>varios</strong> seleccionados, tocar uno <strong>lo quita</strong> y los demás siguen seleccionados.</li>
+        <li>Arrastrar con el dedo sobre un elemento seleccionado lo <strong>mueve</strong>, sin mover también la vista.</li>
       </ul>
 
       <h3>Mover, cambiar tamaño y girar</h3>
@@ -1050,7 +1066,12 @@
     <!-- ============================================================ -->
     <section id="exportar" class="card">
       <h2>Exportar y compartir</h2>
-      <p>Toca <strong>Archivo</strong> (icono de carpeta) en la barra superior:</p>
+      <p>
+        Toca <strong>Archivo</strong> (icono de carpeta) en la barra superior. Si tu pantalla
+        es pequeña, <strong>desliza el menú hacia arriba</strong> para ver todas las opciones.
+        Además de <strong>Guardar</strong>, <strong>Nuevo proyecto</strong>,
+        <a href="#diseno">Diseño del documento y plantillas</a>, ahí están las exportaciones:
+      </p>
       <ul>
         <li><strong>Exportar PDF (documento)</strong>: todo el documento, con calidad de impresión.</li>
         <li><strong>Exportar imagen (página actual)</strong>: un PNG de la página.</li>
