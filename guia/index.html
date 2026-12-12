@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Guía de uso de Numdroid: crea y presenta material matemático con texto, ecuaciones, gráficas, formas, circuitos, imágenes y dibujo a mano." />
-  <title>Guía de uso - Numdroid</title>
+  <title>Guía de uso — Numdroid</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -105,8 +105,8 @@
   <main>
 
     <article class="card">
-      <h1>Guía de uso — Numdroid</h1>
-      <p class="meta">Versión de la app: 2.51 · Última actualización: 5 de diciembre de 2026</p>
+      <h1>Guía de uso - Numdroid</h1>
+      <p class="meta">Versión de la app: 2.52 · Última actualización: 11 de diciembre de 2026</p>
       <p>
         Numdroid es una app para crear y presentar material matemático en hojas: texto,
         ecuaciones, gráficas, formas geométricas, circuitos, diagramas de flujo, imágenes
@@ -131,6 +131,7 @@
           <li><a href="#papelera">Papelera</a></li>
           <li><a href="#nube">Copia en Google Drive</a></li>
           <li><a href="#paginas">Páginas</a></li>
+          <li><a href="#diseno">Diseño del documento y plantillas</a></li>
           <li><a href="#seleccionar">Seleccionar y organizar</a></li>
           <li><a href="#ajuste">Rejilla y alineación</a></li>
           <li><a href="#texto">Texto</a></li>
@@ -143,6 +144,7 @@
           <li><a href="#presentacion">Presentación</a></li>
           <li><a href="#exportar">Exportar y compartir</a></li>
           <li><a href="#premium">Numdroid Premium</a></li>
+          <li><a href="#comunidad">Comunidad en Discord</a></li>
           <li><a href="#faq">Preguntas frecuentes</a></li>
         </ol>
       </nav>
@@ -201,9 +203,10 @@
         páginas y formato de hoja. Puedes verlos en rejilla, en lista o en vista compacta.
       </p>
       <ul>
-        <li><strong>Buscar</strong>: escribe parte del nombre.</li>
+        <li><strong>Buscar</strong>: toca la <strong>lupa</strong> y escribe parte del nombre. Mientras el campo está abierto, la <strong>✕</strong> lo cierra y borra la búsqueda.</li>
+        <li><strong>Únete en Discord</strong>: el botón azul junto a la lupa abre la <a href="#comunidad">comunidad de Numdroid</a>.</li>
         <li><strong>Ordenar</strong>: por <strong>Fecha</strong> o por <strong>Nombre</strong>. Toca el control con la flecha para invertir el orden.</li>
-        <li><strong>Todos | Carpetas | Ejemplos</strong>: muestra todos los proyectos, navega por tus <a href="#carpetas">carpetas</a>, o abre demos incluidas. <strong>Ver</strong> un ejemplo no gasta cupo; <strong>Duplicar a mis proyectos</strong> crea una copia editable que sí cuenta en el plan gratis.</li>
+        <li><strong>Todos | Carpetas | Plantillas | Ejemplos</strong>: muestra todos los proyectos, navega por tus <a href="#carpetas">carpetas</a>, gestiona tus <a href="#diseno">plantillas de diseño</a>, o abre demos incluidas. <strong>Ver</strong> un ejemplo no gasta cupo; <strong>Duplicar a mis proyectos</strong> crea una copia editable que sí cuenta en el plan gratis.</li>
         <li><strong>Abrir</strong>: toca la tarjeta del proyecto.</li>
         <li><strong>Crear</strong>: toca <strong>+</strong>.</li>
       </ul>
@@ -397,9 +400,17 @@
     <!-- ============================================================ -->
     <section id="paginas" class="card">
       <h2>Páginas</h2>
+      <h3>Modo del documento</h3>
+      <p>Al crear un proyecto nuevo eliges cómo se organizan sus hojas. <strong>No se puede cambiar después</strong>:</p>
+      <ul>
+        <li><strong>Continuo</strong>: varias hojas en la misma vista, una tras otra, como una pizarra. Usa tamaños de papel (A5 a A2 y Letter).</li>
+        <li><strong>Por hojas</strong>: una hoja a la vez, con una transformación al cambiar de página. Usa formatos de pantalla (<strong>Compacto</strong>, <strong>Estándar</strong> o <strong>Amplio</strong>).</li>
+      </ul>
+
+      <h3>El menú de páginas</h3>
       <p>
-        Se muestra una página a la vez. Para gestionarlas, toca el contador de páginas
-        (por ejemplo <code>2/5</code>) en la barra superior. Se abre el menú de páginas.
+        Para gestionar las páginas, toca el contador (por ejemplo <code>2/5</code>) en la
+        barra superior. Se abre el menú de páginas.
       </p>
 
       <h3>Qué puedes hacer desde el menú de páginas</h3>
@@ -414,14 +425,16 @@
 
       <h3>Formato de hoja</h3>
       <p>
-        Puedes elegir tamaño de papel (A5 a A2, Letter), formatos de pantalla
-        (<strong>Compacto</strong>, <strong>Estándar</strong> o <strong>Amplio</strong>) y la
-        orientación vertical u horizontal.
+        Puedes elegir el tamaño y la orientación vertical u horizontal. Los tamaños
+        disponibles dependen del <a href="#paginas">modo del documento</a>: papel
+        (A5 a A2, Letter) en <strong>Continuo</strong> y formatos de pantalla
+        (<strong>Compacto</strong>, <strong>Estándar</strong> o <strong>Amplio</strong>) en
+        <strong>Por hojas</strong>.
       </p>
       <div class="note premium">
         <strong>Premium</strong>
-        En el plan gratis se usan A5, A4 o Pantalla compacta, en vertical. El resto de tamaños y orientaciones requieren
-        Numdroid Premium.
+        En el plan gratis se usan A5 y A4 (vertical u horizontal) y pantallas Compacta o Estándar.
+        Amplia, A3–A2 y Letter requieren Numdroid Premium.
       </div>
 
       <h3>Color de la página</h3>
@@ -436,6 +449,57 @@
         ecuaciones, las formas y los trazos se ajustan solos para seguir siendo legibles.
         Para eliminar un color propio, mantenlo pulsado.
       </p>
+      <p>
+        Al crear un color propio (<strong>Personalizar</strong>) puedes escribir su código
+        <strong>Hex</strong> o usar el <strong>cuentagotas</strong>; ver
+        <a href="#cuentagotas">Cuentagotas</a>.
+      </p>
+      <p class="back"><a href="#indice">↑ Volver al índice</a></p>
+    </section>
+
+    <!-- ============================================================ -->
+    <section id="diseno" class="card">
+      <h2>Diseño del documento y plantillas</h2>
+      <p>
+        El <strong>diseño del documento</strong> es lo que se repite en todas las páginas:
+        encabezados, pies, números de página, franjas, bordes, fondos de imagen o marcas de
+        agua. Se edita una sola vez y aparece en cada hoja.
+      </p>
+
+      <h3>Editar el diseño</h3>
+      <ol>
+        <li>Abre el menú <strong>Archivo</strong> y toca <strong>Diseño del documento</strong>.</li>
+        <li>Verás una hoja en blanco con un aviso superior. Usa la barra de herramientas como siempre para añadir <strong>textos</strong>, <strong>ecuaciones</strong>, <strong>formas</strong> e <strong>imágenes</strong>.</li>
+        <li>Elige el <strong>Plano</strong>: <strong>Detrás</strong> (fondos y marcas de agua, por debajo de tu contenido) o <strong>Delante</strong> (encabezados, pies, franjas y bordes, por encima).</li>
+        <li>Toca <strong>Listo</strong> para volver al documento.</li>
+      </ol>
+      <ul>
+        <li><strong>Número de página</strong>: en un texto del diseño, el botón <strong>Página</strong> inserta el número de cada hoja en varios formatos (<code>1</code>, <code>1/3</code>, <code>Página 1</code>, <code>Página 1 de 3</code>).</li>
+        <li><strong>Marca de agua</strong>: en una imagen puedes bajar su <strong>Opacidad</strong> para que quede suave de fondo.</li>
+        <li>Los trazos del lápiz que no hayas convertido en texto, ecuación o forma <strong>se descartan</strong> al salir del diseño.</li>
+        <li>El color de la hoja sigue eligiéndose en el menú de <a href="#paginas">páginas</a>.</li>
+      </ul>
+
+      <h3>Plantillas de diseño</h3>
+      <p>
+        Una <strong>plantilla</strong> guarda el diseño de página y su formato (modo, tamaño y
+        orientación) para reutilizarlo en otros documentos. <strong>No guarda</strong> el
+        contenido, los trazos ni las páginas: el diseño se repite igual en todas las hojas del
+        documento nuevo.
+      </p>
+      <ul>
+        <li><strong>Galería → Plantillas</strong>: ahí ves tus plantillas con miniatura. Toca <strong>+</strong> para crear una (nombre, formato y diseño).</li>
+        <li>El menú <strong>⋮</strong> de cada plantilla permite <strong>Usar en documento nuevo</strong>, <strong>Renombrar</strong>, <strong>Duplicar</strong> y <strong>Eliminar</strong>.</li>
+        <li><strong>Documento nuevo</strong>: en <em>Diseño inicial</em> elige <strong>En blanco</strong> o <strong>Usar plantilla</strong>. Con una plantilla, el documento usa su mismo formato.</li>
+        <li><strong>Archivo → Aplicar plantilla</strong>: sustituye el diseño del documento abierto por una copia de la plantilla (solo plantillas del mismo modo; pide confirmación).</li>
+        <li><strong>Archivo → Guardar como plantilla</strong>: guarda el diseño actual del documento (no su contenido ni sus trazos) como plantilla nueva.</li>
+        <li><strong>Archivo → Actualizar plantilla</strong>: si el documento nació de una plantilla, reemplaza esa plantilla con su diseño actual.</li>
+      </ul>
+      <div class="note">
+        <strong>Consejo</strong>
+        El diseño se copia al documento: editar un documento no cambia la plantilla, y
+        actualizar una plantilla no cambia los documentos que ya la usan.
+      </div>
       <p class="back"><a href="#indice">↑ Volver al índice</a></p>
     </section>
 
@@ -493,7 +557,8 @@
 
       <h3>Otras opciones del panel</h3>
       <ul>
-        <li><strong>Capas</strong>: lleva un elemento al frente o atrás.</li>
+        <li><strong>Capas</strong>: <strong>Delante</strong> y <strong>Detrás</strong> mueven el elemento un nivel; <strong>Al frente</strong> y <strong>Al fondo</strong> lo llevan al extremo. También hay <strong>Bloquear</strong>, que fija su posición para no moverlo sin querer (<strong>Desbloquear</strong> lo libera).</li>
+        <li><strong>Alinear</strong>: con <strong>un</strong> elemento seleccionado, lo alinea a la hoja (izquierda, centro, derecha, arriba, centro o abajo) dejando un margen en los bordes, para que un encabezado o un pie no queden pegados al borde. Con <strong>dos o más</strong>, los alinea entre sí y permite <strong>centrarlos en la hoja</strong>; con <strong>tres o más</strong>, también <strong>distribuirlos</strong> con el mismo espacio entre ellos (horizontal o vertical).</li>
         <li><strong>Mover a otra página</strong>: si el documento tiene varias páginas.</li>
         <li><strong>Texto</strong> y <strong>Ecuación</strong>: si seleccionas un trazo del lápiz, puedes convertirlo en texto o en ecuación editable, igual que en el modo <a href="#dibujo">Asistido</a>.</li>
         <li><strong>Eliminar</strong>.</li>
@@ -818,7 +883,8 @@
       <ul>
         <li><strong>Mover</strong>: arrástrala.</li>
         <li><strong>Cambiar tamaño</strong>: arrastra el mango de la esquina. La imagen mantiene sus proporciones.</li>
-        <li><strong>Girar, capas, copiar, mover de página o eliminar</strong>: desde el panel inferior.</li>
+        <li><strong>Opacidad</strong>: desde el panel inferior puedes hacerla semitransparente, útil para marcas de agua en el <a href="#diseno">diseño del documento</a>.</li>
+        <li><strong>Girar, alinear, capas, copiar, mover de página o eliminar</strong>: desde el panel inferior.</li>
       </ul>
       <div class="note">
         <strong>Consejo</strong>
@@ -883,10 +949,29 @@
       </p>
       <ul>
         <li><strong>Cometa</strong>: el rastro se desvanece solo.</li>
-        <li><strong>Tinta</strong>: el rastro permanece hasta que tocas <strong>Limpiar</strong>.</li>
+        <li><strong>Tinta</strong>: el rastro permanece hasta que tocas <strong>Limpiar tinta</strong>. Con <strong>Auto-limpiar si no escribes</strong> se borra solo tras unos segundos sin trazar.</li>
       </ul>
       <p>
+        En las opciones del panel (botón para expandirlo) también ajustas el
+        <strong>grosor</strong> y el <strong>brillo</strong> del láser. Si tu dispositivo tiene
+        lápiz óptico (por ejemplo S Pen), puedes activar <strong>Mostrar punta al acercar el
+        S Pen</strong> para ver la bolita del láser antes de tocar la pantalla.
+      </p>
+      <p>
         Los colores, grosores y modos que elijas se recuerdan en cada proyecto.
+      </p>
+
+      <h3 id="cuentagotas">Colores propios y cuentagotas</h3>
+      <p>
+        En cualquier selector de color, toca <strong>Personalizar</strong> para crear un color:
+        mueve el cuadro de saturación y el tono, o escribe su código <strong>Hex</strong>, y
+        confirma con <strong>Aplicar</strong>. Tus colores quedan en <strong>Míos</strong>.
+      </p>
+      <p>
+        Toca el icono del <strong>cuentagotas</strong> para tomar un color de lo que ya hay en
+        la hoja: toca o arrastra sobre el lienzo (una lupa muestra el color bajo tu dedo) y
+        suelta para elegirlo. Si no hay ningún objeto bajo el dedo, toma el color de fondo de
+        la página. También funciona al crear un color propio para el fondo de la hoja.
       </p>
       <p class="back"><a href="#indice">↑ Volver al índice</a></p>
     </section>
@@ -1013,7 +1098,7 @@
           <tbody>
             <tr><td>Proyectos</td><td>Hasta 20 (los Ejemplos no cuentan al verlos)</td><td>Ilimitados</td></tr>
             <tr><td>Páginas por proyecto</td><td>Hasta 10</td><td>Ilimitadas</td></tr>
-            <tr><td>Formato de hoja</td><td>A5 / A4 / Pantalla compacta, vertical</td><td>A3–A2, Letter, pantallas Estándar/Amplio, horizontal</td></tr>
+            <tr><td>Formato de hoja</td><td>A5 / A4 (ambas ori.); pantallas Compacta / Estándar</td><td>A3–A2, Letter, pantalla Amplia</td></tr>
             <tr><td>Edición y presentación</td><td>Completas</td><td>Completas</td></tr>
             <tr><td>Exportar PNG</td><td>Sí</td><td>Sí</td></tr>
             <tr><td>Exportar PDF</td><td>Con marca de agua</td><td>Sin marca de agua</td></tr>
@@ -1067,6 +1152,34 @@
           Mientras siga activa, la pastilla Premium te lo recuerda con un enlace.
         </li>
       </ol>
+      <p class="back"><a href="#indice">↑ Volver al índice</a></p>
+    </section>
+
+    <!-- ============================================================ -->
+    <section id="comunidad" class="card">
+      <h2>Comunidad en Discord</h2>
+      <p>
+        Numdroid tiene una comunidad en Discord para resolver dudas, compartir consejos y
+        mostrar lo que haces con la app. Es un espacio para personas <strong>mayores de
+        18 años</strong>.
+      </p>
+      <ul>
+        <li><strong>Tutoriales</strong>: guías para sacarle partido a la app.</li>
+        <li><strong>Ayuda y soporte</strong>: pregunta tus dudas y ayuda a otros.</li>
+        <li><strong>Archivos Numdroid</strong>: comparte y descarga documentos <code>.numdroid</code> (puedes abrirlos con <strong>Importar</strong> en la galería).</li>
+        <li><strong>Sugerencias</strong> y <strong>errores y reportes</strong>: cuéntanos qué mejorar o qué falla.</li>
+      </ul>
+      <p>
+        Para entrar, toca <strong>Únete en Discord</strong> en la galería o usa este enlace:
+        <a href="https://discord.gg/NEy49MVFw" rel="noopener">discord.gg/NEy49MVFw</a>.
+      </p>
+      <div class="note">
+        <strong>Importante</strong>
+        Discord es un servicio independiente, con sus propios términos y política de privacidad,
+        y necesitas una cuenta de Discord. La app solo abre el enlace en tu navegador o en la app
+        de Discord y no comparte tus proyectos ni tus datos. Antes de abrir un <code>.numdroid</code>
+        de otra persona, recuerda que es contenido hecho por terceros.
+      </div>
       <p class="back"><a href="#indice">↑ Volver al índice</a></p>
     </section>
 
@@ -1135,7 +1248,21 @@
       </p>
 
       <h3>¿Puedo ver todas las páginas a la vez?</h3>
-      <p>Por ahora se muestra una página cada vez. Usa el carrusel del menú de páginas para saltar entre ellas.</p>
+      <p>
+        Depende del <a href="#paginas">modo del documento</a>: en <strong>Continuo</strong> las
+        hojas se ven seguidas en la misma vista, y en <strong>Por hojas</strong> se muestra una
+        cada vez (usa el carrusel del menú de páginas para saltar entre ellas). El modo se elige al
+        crear el documento y no se puede cambiar después.
+      </p>
+
+      <h3>¿Puedo poner el mismo encabezado o número de página en todas las hojas?</h3>
+      <p>
+        Sí, con el <a href="#diseno">diseño del documento</a> (Archivo → Diseño del documento).
+        Si quieres reutilizarlo en otros documentos, guárdalo como plantilla.
+      </p>
+
+      <h3>¿Dónde puedo preguntar mis dudas o compartir documentos?</h3>
+      <p>En la <a href="#comunidad">comunidad de Discord</a>, o por correo si prefieres.</p>
 
       <h3>¿Puedo cambiar el grosor del contorno de las formas?</h3>
       <p>Sí, desde el panel de <strong>Estilo</strong> de la forma seleccionada.</p>
@@ -1167,3 +1294,4 @@
   </main>
 </body>
 </html>
+
